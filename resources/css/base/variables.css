@@ -1,0 +1,20 @@
+:root {
+    --bg: #041526;
+    --bg-secondary: #0E1F43;
+
+    --surface: #202E62;
+    --surface-dark: #1E2022;
+
+    --foreground: #F3F7FA;
+    --text-secondary: #667070;
+
+    --accent-blue: #468CC5;
+    --accent-cyan: #03B1E3;
+    --accent-teal: #03A89B;
+
+    --border: rgba(255,255,255,0.08);
+
+    --glow-blue: rgba(70, 140, 197, 0.35);
+    --glow-cyan: rgba(3, 177, 227, 0.35);
+    --glow-teal: rgba(3, 168, 155, 0.30);
+}
